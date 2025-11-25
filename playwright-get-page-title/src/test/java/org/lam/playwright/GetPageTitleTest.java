@@ -26,5 +26,8 @@ public class GetPageTitleTest {
         String pageTitle = page.title();
 
         Assertions.assertTrue(pageTitle.contains("Practice Software Testing"));
+
+        browser.close();
+        playwright.close();
     }
 }
